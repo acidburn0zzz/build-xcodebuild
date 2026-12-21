@@ -15,7 +15,7 @@
     }
   },
   "dependencies": {
-    "glob": "^6.0.1"
+    "glob": "^15.0.9"
   },
   "devDependencies": {
     "babel-eslint": "^4.1.5",
